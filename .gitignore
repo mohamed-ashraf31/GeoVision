@@ -1,0 +1,9 @@
+# Veri seti ve model kontrol noktaları depoya eklenmez (README'deki talimatlara bakın)
+data/
+outputs/runs/
+outputs/runs_quick/
+outputs/results/test_predictions*.npz
+*.pt
+*.npy
+__pycache__/
+.ipynb_checkpoints/
