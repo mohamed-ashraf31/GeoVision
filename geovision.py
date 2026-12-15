@@ -443,7 +443,7 @@ def train_model(model: nn.Module, X: torch.Tensor, y: torch.Tensor, train_idx, v
         start_ep, best_f1, best_ep, bad = ck["epoch"] + 1, ck["best_f1"], ck["best_ep"], ck["bad"]
         hist, elapsed = ck["history"], ck.get("elapsed", 0.0)
         best_state = torch.load(best_path, map_location="cpu", weights_only=False) if os.path.exists(best_path) else None
-        torch.set_rng_state(ck["torch_rng"])
+        torch.set_rng_state(ck["torch_rng"].cpu())  # map_location GPU'ya taşır; RNG durumu CPU tensörü olmalı
         if verbose: print(f"  ↻ {last_path} bulundu, epoch {start_ep + 1}'den devam ediliyor.")
         if bad >= patience:
             start_ep = max_epochs  # erken durdurma zaten tetiklenmişti
