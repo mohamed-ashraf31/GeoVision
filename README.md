@@ -15,6 +15,16 @@ eğitim verisinin %10'u kullanıldığında daha mı büyüktür?
 
 ---
 
+## Final raporu
+
+- 📄 **Rapor (PDF):** [`report/MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_Rapor.pdf`](report/MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_Rapor.pdf)
+- 📝 **Rapor (Word):** [`report/MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_Rapor.docx`](report/MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_Rapor.docx)
+- Rapordaki tüm sonuç tabloları ve şekiller: [`report/outputs/results/`](report/outputs/results/) ve [`report/outputs/figures/`](report/outputs/figures/)
+
+**Özet sonuç (test, makro-F1, 3 tohum ortalaması ± SS):** tam veride GeoVisionNet (A) 0.9776 ± 0.0019, en iyi B modeli (ResNet50, B3 tam ince ayar) 0.9873 ± 0.0029; eğitim verisinin %10'unda A 0.8670 ± 0.0033, en iyi B (ResNet50 B3) 0.9705 ± 0.0018.
+
+---
+
 ## Depo yapısı
 
 ```
@@ -27,6 +37,12 @@ GeoVision/
 │   ├── MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_2.ipynb   # A modeli: GeoVisionNet + ayar
 │   ├── MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_3.ipynb   # B modelleri: MobileNetV2, ResNet50
 │   └── MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_4.ipynb   # test değerlendirmesi + hata analizi
+├── report/
+│   ├── MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_Rapor.pdf    # final raporu
+│   ├── MohamedSayed_22040301236_MoustafaMohamed_22040301194_GeoVision_FET312_Rapor.docx   # final raporu (Word)
+│   ├── build_report.py   # raporu şablondan ve sonuçlardan üreten betik
+│   ├── texts.json        # rapor metinleri
+│   └── outputs/          # rapordaki sonuçların ve şekillerin kopyası
 └── outputs/              # not defterleri tarafından üretilir
     ├── splits/           # eurosat_split_seed42.json (bölünme indeksleri), train_norm_stats.json
     ├── results/          # ayar tabloları, doğrulama ve test sonuçları (csv/json)
