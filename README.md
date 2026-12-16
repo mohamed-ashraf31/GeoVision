@@ -1,4 +1,36 @@
-# GeoVision · FET312 Derin Öğrenme Final Projesi
+# GeoVision 🛰️
+
+**Land-use classification of EuroSAT satellite images: a CNN built from scratch vs. transfer learning (ResNet50, MobileNetV2) in PyTorch.**
+
+> 🇬🇧 English summary below · 🇹🇷 Türkçe proje dokümantasyonu aşağıda.
+
+![Example images from the 10 EuroSAT classes](report/outputs/figures/class_examples.png)
+
+## English summary
+
+**Question:** Do ImageNet-pretrained models (MobileNetV2, ResNet50) beat our own CNN trained from scratch (GeoVisionNet), and does the gap grow when only 10% of the training data is available?
+
+- **Data:** EuroSAT RGB, 27,000 images (64×64), 10 land-use classes, stratified 70/15/15 split.
+- **Model A, GeoVisionNet:** 4-block CNN (~1.2M parameters) designed step by step with an ablation study and grid search.
+- **Model B, transfer learning:** MobileNetV2 and ResNet50 in three setups: feature extraction (B1), partial fine-tuning (B2) and full fine-tuning (B3).
+- **Evaluation:** macro-F1 on a held-out test set, mean ± std over 3 seeds; all choices made on validation only.
+
+| Training data | GeoVisionNet (from scratch) | Best transfer model (ResNet50, full fine-tuning) |
+|---|---|---|
+| 100% | 0.9776 ± 0.0019 | **0.9873 ± 0.0029** |
+| 10%  | 0.8670 ± 0.0033 | **0.9705 ± 0.0018** |
+
+**Takeaway:** with the full data our small CNN comes within one point of ResNet50, but with only 10% of the data transfer learning wins by about 10 points.
+
+![Test macro-F1 of all models](report/outputs/figures/final_test_macro_f1.png)
+
+**Tech:** Python · PyTorch · torchvision · scikit-learn · pandas · Google Colab (T4 GPU)
+
+**Team:** Mohamed Ashraf Mohamed Sayed · Moustafa Mohamed Hamdy Mohamed (FET312 Deep Learning course, Istanbul Topkapı University)
+
+---
+
+## GeoVision · FET312 Derin Öğrenme Final Projesi
 
 **Uydu görüntülerinde arazi kullanımı sınıflandırması: sıfırdan CNN (GeoVisionNet) ve aktarım öğrenmesi (MobileNetV2 / ResNet50; B1 öznitelik çıkarma, B2 kısmi ve B3 tam ince ayar)**
 
