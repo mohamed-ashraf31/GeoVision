@@ -1,0 +1,7 @@
+model,senaryo,eğitilebilir param.,toplam param.,eğitilebilir %,dondurulan katmanlar
+mobilenet_v2,B1 öznitelik çıkarma,12810,2236682,0.6,tüm gövde (19/19 blok)
+mobilenet_v2,B2 kısmi ince ayar,1694154,2236682,75.7,14/19 blok (çözülen: backbone.14…sonu)
+mobilenet_v2,B3 tam ince ayar,2236682,2236682,100.0,yok (tüm katmanlar eğitilir)
+resnet50,B1 öznitelik çıkarma,20490,23528522,0.1,tüm gövde (6/6 blok)
+resnet50,B2 kısmi ince ayar,14985226,23528522,63.7,5/6 blok (çözülen: backbone.7…sonu)
+resnet50,B3 tam ince ayar,23528522,23528522,100.0,yok (tüm katmanlar eğitilir)

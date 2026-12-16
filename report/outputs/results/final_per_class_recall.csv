@@ -1,0 +1,12 @@
+,tam,tam,tam,%10,%10,%10
+,Temel: renk histogramı + LR,A: GeoVisionNet (sıfırdan),B3: ResNet50 tam ince ayar,Temel: renk histogramı + LR,A: GeoVisionNet (sıfırdan),B3: ResNet50 tam ince ayar
+AnnualCrop,0.678,0.961,0.975,0.562,0.892,0.955
+Forest,0.911,1.0,0.997,0.849,0.961,0.988
+HerbaceousVegetation,0.567,0.974,0.984,0.48,0.819,0.965
+Highway,0.229,0.983,0.99,0.219,0.668,0.958
+Industrial,0.824,0.985,0.991,0.864,0.956,0.982
+Pasture,0.83,0.971,0.984,0.78,0.924,0.953
+PermanentCrop,0.616,0.948,0.971,0.576,0.745,0.935
+Residential,0.687,0.993,0.996,0.691,0.977,0.997
+River,0.472,0.969,0.989,0.4,0.782,0.974
+SeaLake,0.789,0.99,0.996,0.76,0.964,0.994

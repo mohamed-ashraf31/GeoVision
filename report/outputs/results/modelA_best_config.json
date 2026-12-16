@@ -1,0 +1,8 @@
+{
+  "lr": 0.003,
+  "weight_decay": 0.0001,
+  "n_blocks": 4,
+  "dropout": 0.5,
+  "selected_by": "validation macro-F1",
+  "seed": 42
+}
